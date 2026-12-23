@@ -579,8 +579,8 @@ const unitVideos = {
         10: ["Hw5e-Beginner-U01---Hello!"],
         },
     3: {
-        24: ["br2_004_v1_1","br2_004_v1_2"],
-        25: ["br2_004_v1_3"]
+        24: ["BR2e_Int_V1_1"],
+        25: ["BR2e_Int_V1_2"]
     },
 
     6: {
